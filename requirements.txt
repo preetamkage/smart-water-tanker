@@ -1,0 +1,8 @@
+fastapi==0.141.1
+uvicorn==0.52.4
+SQLAlchemy
+PyMySQL==1.2.0
+passlib
+bcrypt==4.0.1
+python-dotenv
+email-validator

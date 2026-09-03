@@ -1,0 +1,1 @@
+"""Smart Tanker application package."""
